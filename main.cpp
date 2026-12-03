@@ -83,11 +83,24 @@ void collect_triples() {
     (void)total;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int calm_willow();
-extern "C" void clever_willow();
-extern "C" void cobalt_signal();
-extern "C" void gentle_thicket();
-extern "C" void subtle_canyon();
+extern "C" void still_bridge();
+extern "C" void serene_signal();
 
 int main() {
     integer_sqrt();
@@ -100,9 +113,9 @@ int main() {
     leading_zeros();
     mod_cycle();
     collect_triples();
-    clever_willow();
-    cobalt_signal();
-    gentle_thicket();
-    subtle_canyon();
+    char_frequency();
+    shift_right();
+    still_bridge();
+    serene_signal();
     return calm_willow();
 }
