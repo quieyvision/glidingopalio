@@ -69,9 +69,25 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int calm_willow();
-extern "C" void brisk_kite();
-extern "C" void cedar_cove();
+extern "C" void clever_willow();
+extern "C" void cobalt_signal();
+extern "C" void gentle_thicket();
+extern "C" void subtle_canyon();
 
 int main() {
     integer_sqrt();
@@ -82,7 +98,11 @@ int main() {
     text_contains();
     merge_text();
     leading_zeros();
-    brisk_kite();
-    cedar_cove();
+    mod_cycle();
+    collect_triples();
+    clever_willow();
+    cobalt_signal();
+    gentle_thicket();
+    subtle_canyon();
     return calm_willow();
 }
