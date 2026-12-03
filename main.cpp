@@ -35,18 +35,38 @@ void absolute_diff() {
     (void)diff;
 }
 
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
 extern "C" int calm_willow();
-extern "C" void lunar_lantern();
-extern "C" void clever_bridge();
-extern "C" void noble_kite();
+extern "C" void misty_boulder();
+extern "C" void clever_orbit();
 
 int main() {
     integer_sqrt();
     balanced_sum();
     sort_small();
     absolute_diff();
-    lunar_lantern();
-    clever_bridge();
-    noble_kite();
+    text_length();
+    text_contains();
+    misty_boulder();
+    clever_orbit();
     return calm_willow();
 }
