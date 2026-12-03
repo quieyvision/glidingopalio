@@ -55,9 +55,23 @@ void text_contains() {
     (void)found;
 }
 
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int calm_willow();
-extern "C" void misty_boulder();
-extern "C" void clever_orbit();
+extern "C" void brisk_kite();
+extern "C" void cedar_cove();
 
 int main() {
     integer_sqrt();
@@ -66,7 +80,9 @@ int main() {
     absolute_diff();
     text_length();
     text_contains();
-    misty_boulder();
-    clever_orbit();
+    merge_text();
+    leading_zeros();
+    brisk_kite();
+    cedar_cove();
     return calm_willow();
 }
