@@ -41,20 +41,6 @@ void text_length() {
     (void)n;
 }
 
-void text_contains() {
-    std::string text = "hidden harbor";
-    std::string part = "harbor";
-    bool found = false;
-    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
-        bool match = true;
-        for (std::size_t j = 0; j < part.size(); ++j) {
-            if (text[i + j] != part[j]) { match = false; break; }
-        }
-        if (match) { found = true; break; }
-    }
-    (void)found;
-}
-
 void merge_text() {
     std::string a = "quiet";
     std::string b = "stone";
@@ -99,8 +85,9 @@ void shift_right() {
 }
 
 extern "C" int calm_willow();
-extern "C" void still_bridge();
-extern "C" void serene_signal();
+extern "C" void placid_ripple();
+extern "C" void misty_grove();
+extern "C" void placid_prism();
 
 int main() {
     integer_sqrt();
@@ -108,14 +95,14 @@ int main() {
     sort_small();
     absolute_diff();
     text_length();
-    text_contains();
     merge_text();
     leading_zeros();
     mod_cycle();
     collect_triples();
     char_frequency();
     shift_right();
-    still_bridge();
-    serene_signal();
+    placid_ripple();
+    misty_grove();
+    placid_prism();
     return calm_willow();
 }
